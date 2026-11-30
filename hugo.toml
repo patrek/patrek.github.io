@@ -1,5 +1,5 @@
 baseURL = 'https://patrek.github.io'
-languageCode = 'en-ca'
+locale = 'en-ca'
 title = "Patrek's blog"
 description = "This is where I post my blog articles"
 theme = ["github.com/theNewDynamic/gohugo-theme-ananke/v2"]
@@ -20,17 +20,11 @@ custom_css = ["tables.css"]
 [languages]
   [languages.en]
     disabled = false
-    languageCode = ''
-    languageDirection = ''
-    languageName = ''
     contentDir = "content/en"
     title = "Patrek's blog"
     weight = 2
   [languages.fr]
     disabled = false
-    languageCode = ''
-    languageDirection = ''
-    languageName = ''
     contentDir = "content/fr"
     title = "Blog de Patrek"
     weight = 1
