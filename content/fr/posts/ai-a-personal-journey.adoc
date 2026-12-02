@@ -9,14 +9,16 @@ summary: "Deux ans d'évolution dans mon utilisation de l'IA pour développer de
 toc: true
 ---
 
+= Développer avec l'IA - un regard sur deux ans de transformations
+
 == Avant de partir
 _Yves Décary — interprétée par Roch Voisine — https://www.youtube.com/watch?v=J6fs557FPLM[écouter sur YouTube]_
 
 En commençant la rédaction de cet article, je me suis rappelé les premières pages web que j'ai publiées, en 1995. D'abord en regardant des pages existantes et en ouvrant le code source, puis en utilisant un outil qui générait ces pages, et en regardant le code généré.
 
-Avec l'arrivée et l'évolution de l'IA dans les deux dernières années, j'ai l'impression qu'il y a eu un tour de roue important, que j'ai maintenant entre les mains un outil super puissant pour générer du code et résoudre des problèmes, mais que je vois de moins en moins la pertinence de regarder sous le capot. C'est en bonne partie causé par la vitesse et la quantité qui peut être générée et qui fait que tout lire me semble de plus en plus une montagne.
+Avec l'arrivée et l'évolution de l'IA ces deux dernières années, j'ai l'impression qu'il y a eu un tour de roue important, que j'ai maintenant entre les mains un outil super puissant pour générer du code et résoudre des problèmes, mais que je vois de moins en moins la pertinence de regarder sous le capot. C'est en bonne partie causé par la vitesse et la quantité de code qui peut être générée et qui fait que tout lire me semble de plus en plus une montagne.
 
-Je retrace dans cet article l'évolution de mon utilisation de l'IA au cours de cette période, dans mon quotidien, tant comme architecte de solutions, comme développeur que comme membre de la société.
+Je retrace dans cet article l'évolution de mon utilisation de l'IA au cours de cette période, dans mon quotidien, tant comme architecte de solutions, que développeur ou membre de la société.
 
 == Au bout des doigts
 _Claude Dubois — https://www.youtube.com/watch?v=LsMsb_e5ZWc[écouter sur YouTube]_
@@ -27,7 +29,7 @@ Ensuite, les IDE sont arrivés et, pour ce qui constitue une grande partie de ma
 
 Avec le temps, dans un projet donné, j'arrivais à anticiper les impacts de modifications à un endroit du code sur d'autres parties. Je pouvais imaginer rapidement d'où un comportement rapporté pouvait provenir. J'avais une connaissance intime du code auquel je contribuais. Ça signifiait aussi que je pouvais tracer la plupart des exécutions rien qu'en lisant le code et en naviguant dans les méthodes/fonctions sans devoir l'exécuter. Il m'est arrivé plusieurs fois de pouvoir pointer un développeur junior vers la bonne section du code juste par sa description du problème.
 
-C'est comme si le code passait du bout de mes doigts à ma mémoire. J'avais une bonne représentation mentale du code, des systèmes qu'il représentait, de ses caprices et limites. Ce modèle mental comportait aussi beaucoup d'éléments qui n'étaient pas explicitement rédigés où que ce soit, une sorte de tradition. Comme la différence que l'on retrouve quand on lit un texte, une histoire, ou quand on se la fait raconter par quelqu'un. L'oral apporte quelque chose à l'expérience, les intonations, les inflexions, les pauses. La même chose se produit dans du code que l'on a écrit soi-même, ou du moins lu en bonne partie.
+C'est comme si le code passait du bout de mes doigts à ma mémoire. J'avais une bonne représentation mentale du code, des systèmes qu'il représentait, de ses caprices et limites. Ce modèle mental comportait aussi beaucoup d'éléments qui n'étaient pas explicitement rédigés où que ce soit, une sorte de tradition. Comme la différence que l'on retrouve quand on lit un texte, une histoire, ou quand on se la fait raconter par quelqu'un. L'oral apporte quelque chose à l'expérience : les intonations, les inflexions, les pauses. La même chose se produit dans du code que l'on a écrit soi-même, ou du moins lu en bonne partie.
 
 == Les étoiles filantes
 _Jean-François Pauzé — interprétée par Les Cowboys Fringants — https://www.youtube.com/watch?v=j6QGhc67iJY[écouter sur YouTube]_
@@ -42,7 +44,7 @@ J'ai ensuite eu l'opportunité de travailler sur un projet pour lequel on mettai
 
 C'est ensuite que tout s'est mis à aller plus vite. Les modèles dit _frontier_ ont commencé à devenir de plus en plus puissants. Les outils pour les développeurs (que l'on appelle maintenant des _harness_) ont commencé à se multiplier et offrir des fonctionnalités qui permettent d'accélérer le développement.
 
-Il y a environ un an, je commençais à utiliser _Claude Code_. Pendant une certaine période, son éditeur, Anthropic, publiait des mises à jour de l'outil plusieurs fois par semaine, parfois plus d'une fois par jour. C'était difficile de se tenir à jour et d'exploiter toute cette nouveauté. On tentait tant bien que mal d'adapter nos pratiques à un outil qui changeait constamment. Et les nouveautés structurantes étaient nombreuses : serveurs MCP, Skills, évolution des modèles.
+Il y a environ un an, je commençais à utiliser _Claude Code_. Pendant une certaine période, son éditeur, Anthropic, publiait des mises à jour de l'outil plusieurs fois par semaine, parfois plusieurs fois par jour. C'était difficile de se tenir à jour et d'exploiter toute cette nouveauté. On tentait tant bien que mal d'adapter nos pratiques à un outil qui changeait constamment. Et les nouveautés structurantes étaient nombreuses : serveurs MCP, Skills, évolution des modèles.
 
 Petit à petit, j'ai confié à l'IA des tâches que je faisais auparavant moi-même. Même mon réflexe habituel, un `git fetch` suivi d'un `git rebase` pour récupérer le travail de l'équipe, je le lui laisse maintenant, avec en prime un résumé des changements. Sans trop m'en rendre compte, mon rôle et mon activité quotidienne changeaient : je passais de celui qui écrit le code à celui qui le dirige.
 
@@ -51,16 +53,22 @@ _Luc Plamondon — « Le blues du businessman », interprétée par Claude Duboi
 
 Pendant longtemps, j'ai été un artisan du code. Je pouvais lire le code d'un projet, et y déceler les bonnes et moins bonnes pratiques, les patterns utilisés, les zones à risque, le code avait une _odeur_, une élégance qui me parlait, qui me permettait de savoir où porter mon attention, si on pouvait construire sur ce code ou s'il y avait une forme de dette à payer, soit en nécessitant un refactoring ou une réécriture, ou si on était en terrain solide.
 
-Maintenant, je suis plutôt celui qui adresse des demandes ciblées à mon assistant de codage. J'ai une bonne idée des résultats que je souhaite avoir, des pièges possibles, des patterns que je veux savoir présents, mais je ne m'attarde plus au détail du code. Bien sûr, si je demande à l'IA de régler un bug, je suis curieux de savoir quelle est la solution concrète, combien de lignes de code sont affectées. De plus en plus, je fais la revue de ce qui est produit par l'IA comme on fait la revue de quelque chose de rédigé par un sénior, un spécialiste, un expert. Je regarde les grandes lignes, mais je fais confiance. Même avec des humains, c'est une erreur que de faire trop confiance, mais c'est le biais que je réalise que j'ai trop souvent.
+Maintenant, je suis plutôt celui qui adresse des demandes ciblées à mon assistant de codage. J'ai une bonne idée des résultats que je souhaite avoir, des pièges possibles, des patterns que je veux savoir présents, mais je ne m'attarde plus au détail du code. Bien sûr, si je demande à l'IA de régler un bug, je suis curieux de savoir quelle est la solution concrète et combien de lignes de code sont affectées. De plus en plus, je fais la revue de ce qui est produit par l'IA comme on fait la revue de quelque chose de rédigé par un sénior, un spécialiste, un expert. Je regarde les grandes lignes, mais je fais confiance. Même avec des humains, c'est une erreur que de faire trop confiance, mais c'est le biais que je réalise que j'ai trop souvent.
 
 Je garde donc pour moi les décisions d'architecture, de patterns, la traduction du contexte d'affaires, le langage choisi. Mais je laisse la poutine à l'IA.
+
+Ce nouveau rôle transforme aussi ma façon de travailler et de réfléchir. Avant l'arrivée de l'IA, je pouvais attaquer un problème par approximations successives : concevoir une première version de l'API et la rédiger, faire une implémentation naïve, modifier les services impliqués en écrivant du pseudo-code, pour finalement en arriver à une solution que je pouvais présenter à mes collègues. Chaque étape nourrissait la suivante, et ma compréhension du problème mûrissait au même rythme que le code.
+
+Avec l'IA, j'ai l'impression que je dois penser à tout ça en même temps. Pour obtenir un résultat utilisable, ma demande doit déjà contenir l'API, les services touchés, les cas limites et les contraintes. L'IA livre une implémentation complète d'un seul coup, et les étapes intermédiaires, celles qui laissaient les idées décanter, disparaissent.
+
+L'effort intellectuel n'a pas diminué, il s'est condensé en amont, mais comme il est comprimé dans le temps, c'est plus difficile de laisser mijoter, de digérer et de retenir ce qui est fait. Même en m'y appliquant consciemment, j'ai la conviction que ça ne s'ancre pas autant dans ma mémoire. Ce n'est pas juste une question de volonté, mais de fonctionnement du cerveau : la répétition fait partie de la création de la mémoire.
 
 == J’ai souvenir encore…
 _Claude Dubois — interprétée avec Isabelle Boulay — https://www.youtube.com/watch?v=pI-FJN11eqQ[écouter sur YouTube]_
 
 Je me souviens encore des pipelines de données et des dépendances entre les services pour un projet même si je n'ai plus touché depuis plusieurs années. Et c'était un projet développé avec une équipe de 12-15 développeurs. Je suis sûr que je pourrais y retourner rapidement, et sans IA, le remettre en marche et savoir par où passer pour développer une nouvelle fonctionnalité.
 
-Par contraste, je ne me souviens presque pas du code et des pratiques du projet sur lequel j'ai travaillé de janvier à juin de cette année. Principalement parce que j'y ai travaillé avec l'IA de façon massive. Dans ce projet, je laissais l'IA lire le ticket de description du récit (_user story_), me poser des questions pour clarifier certaines choses, puis produire le code. Avant de soumettre, je demandais à l'IA de me démontrer les changements effectifs dans le navigateur. Comme l'IA avait aussi accès à la base de données locale, elle pouvait facilement trouver ou générer des cas d'utilisation sans que j'y passe un temps fou. J'ai donc livré beaucoup plus de fonctionnalités, mais je ne me souviens que peu ou pas du code produit ou de la structure générale des modules.
+Par contraste, je ne me souviens presque pas du code et des pratiques du projet sur lequel j'ai travaillé de janvier à juin de cette année. Principalement parce que j'y ai travaillé avec l'IA de façon massive. Dans ce projet, je laissais l'IA lire le ticket de description du récit (_user story_), me poser des questions pour clarifier certaines choses, autant de décisions à prendre d'un coup, en amont, puis produire le code. Avant de soumettre, je demandais à l'IA de me démontrer les changements effectifs dans le navigateur. Comme l'IA avait aussi accès à la base de données locale, elle pouvait facilement trouver ou générer des cas d'utilisation sans que j'y passe un temps fou. J'ai donc livré beaucoup plus de fonctionnalités, mais je ne me souviens que peu ou pas du code produit ou de la structure générale des modules.
 
 D'un côté, je m'inquiète un peu de ne plus connaître intimement le code que j'ai touché, je me dis que j'ai perdu quelque chose.
 
@@ -79,7 +87,7 @@ Mais de ce parcours, j'ai bâti une expertise qui me permet d'anticiper les prob
 
 Le passage de l'IA générative aux aides massives à la programmation a été rapide. Personne n'en mesure encore vraiment les conséquences à long terme. Et pas juste parce que c'est nouveau, mais bien parce que les changements en cours sont une rupture, et qu'on ne comprend pas encore ce qu'il y a de l'autre côté de cette rupture.
 
-Il est sûr que plusieurs savoirs et savoir-faire perdent en pertinence. Les particularités de la syntaxe, les détails d'implémentation, les fonctions et méthodes existantes vont probablement passer à la trappe. D'autres se perdront peut-être parce que liés à la façon dont la rédaction de code entraine le cerveau, même s'ils demeurent pertinents pour comprendre ce qui est produit.
+Il est sûr que plusieurs savoirs et savoir-faire perdent en pertinence : Les particularités de la syntaxe, les détails d'implémentation, les fonctions et méthodes existantes vont probablement passer à la trappe. D'autres savoirs se perdront peut-être, faute de cette répétition qui ancre la mémoire, même s'ils demeurent pertinents pour comprendre ce qui est produit.
 
 L'évolution des méthodes de travail est en accélération avec l'IA. Ça affecte tout le monde dans le domaine du développement logiciel, pas juste ceux qui étaient des artisans du code.
 
@@ -90,7 +98,7 @@ La vraie question est de savoir comment les développeurs juniors vont acquérir
 == Le monde est fou (Ne tuons pas la beauté du monde)
 _Luc Plamondon — interprétée par Renée Claude — https://www.youtube.com/watch?v=7uihS803naI[écouter sur YouTube]_
 
-En discutant avec mes collègues — gestionnaires de projets, designers, testeurs, etc — j'ai pu confirmer que l'IA touche tout le monde et transforme le travail de chacun. Des craintes, allant jusqu'à celle de perdre son travail existent. Des questions ayant une portée plus large se posent.
+En discutant avec mes collègues — gestionnaires de projets, designers, testeurs, etc — j'ai pu confirmer que l'IA touche tout le monde et transforme le travail de chacun. Des craintes, allant jusqu'à celle de perdre son travail, existent. Des questions ayant une portée plus large se posent.
 
 Qui est responsable du code produit par l'IA ? Le https://academy.claude.com/courses/ai-fluency-framework-foundations/the-4d-framework[cadre des 4D d'Anthropic] — Délégation, Description, Discernement et Diligence — place la responsabilité finale entre les mains de l'humain, qui doit évaluer et approuver le travail réalisé avec l'aide de l'IA.
 
