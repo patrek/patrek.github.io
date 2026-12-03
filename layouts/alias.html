@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="{{ site.Language.Lang }}">
+<head>
+  <title>{{ .Permalink }}</title>
+  <link rel="canonical" href="{{ .Permalink }}">
+  <meta charset="utf-8">
+{{- if .Page.IsHome }}
+  {{- $homes := dict }}
+  {{- range .Page.AllTranslations }}
+    {{- $homes = merge $homes (dict .Language.Lang .RelPermalink) }}
+  {{- end }}
+  {{- /* Root redirect: last language visited, else the browser's preferred language, else the default. */}}
+  <script>
+    (function () {
+      var homes = {{ $homes }};
+      var lang = null;
+      try { lang = localStorage.getItem('lang'); } catch (e) {}
+      if (!homes[lang]) {
+        var preferred = navigator.languages || [navigator.language || ''];
+        lang = preferred
+          .map(function (l) { return l.slice(0, 2).toLowerCase(); })
+          .find(function (l) { return homes[l]; });
+      }
+      location.replace(homes[lang] || {{ .Page.RelPermalink }});
+    })();
+  </script>
+  <noscript><meta http-equiv="refresh" content="0; url={{ .Permalink }}"></noscript>
+{{- else }}
+  <meta http-equiv="refresh" content="0; url={{ .Permalink }}">
+{{- end }}
+</head>
+</html>

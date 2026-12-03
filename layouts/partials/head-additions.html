@@ -1,2 +1,4 @@
 {{ $asciidocSidebar := resources.Get "ananke/css/asciidoc-sidebar.css" | resources.Minify }}
 <link rel="stylesheet" href="{{ $asciidocSidebar.RelPermalink }}">
+{{- /* Remember the language last viewed so the root page (layouts/alias.html) sends the visitor back to it. */}}
+<script>try { localStorage.setItem('lang', {{ site.Language.Lang }}); } catch (e) {}</script>
