@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>404</title>
+  <script>
+    // GitHub Pages serves this file for every missing URL.
+    (function () {
+      var path = location.pathname;
+      var match = path.match(/^\/(fr|en)\//);
+      if (match) {
+        location.replace('/' + match[1] + '/404.html');
+      } else {
+        // English pages used to live at the site root, before French became the default language.
+        location.replace('/en' + path + location.search + location.hash);
+      }
+    })();
+  </script>
+</head>
+<body>
+  <p>Page introuvable / Page not found. <a href="/">Accueil / Home</a></p>
+</body>
+</html>
