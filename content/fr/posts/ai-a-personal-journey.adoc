@@ -1,6 +1,6 @@
 ---
 date: "2026-12-03T00:00:00-05:00"
-draft: true
+draft: false
 title: "Développer avec l'IA - un regard sur deux ans de transformations"
 description: "Mon parcours et mes réflexions sur deux ans d'utilisation de l'intelligence artificielle dans le développement logiciel"
 featured_image: "/images/ai-a-journey.png"
