@@ -16,9 +16,9 @@ Publié initialement sur [dev.to](https://dev.to/onepoint/sops-secrets-encryptes
 
 ## Partager ses secrets en toute sécurité avec SOPS
 
-Il arrive dans certaines situations que l'on doive partager des secrets avec d'autres personnes. Que ce soit pour ne pas utiliser de mot de passe par défaut pendant la phase locale du développement, pour quand nous voulons conserver dans un dépôt les valeurs qu'on poussera dans une voute ou pour toutes autres raisons valides dans votre contexte.
+Il arrive dans certaines situations que l'on doive partager des secrets avec d'autres personnes. Que ce soit pour ne pas utiliser de mot de passe par défaut pendant la phase locale du développement, pour quand nous voulons conserver dans un dépôt les valeurs qu'on poussera dans une voute ou pour toute autre raison valide dans votre contexte.
 
-On peut bien sûr avoir un dépôt privé avec accès limités, mais il se peut qu'une erreur de manipulation ou de configuration fasse en sorte que ce dépot devienne public dans le futur. Ou encore, un ordinateur avec un clone du dépôt peut être volé ou perdu.
+On peut bien sûr avoir un dépôt privé avec accès limité, mais il se peut qu'une erreur de manipulation ou de configuration fasse en sorte que ce dépôt devienne public dans le futur. Ou encore, un ordinateur avec un clone du dépôt peut être volé ou perdu.
 
 Il vaut donc mieux chiffrer ces secrets avant de les partager.
 
@@ -49,7 +49,7 @@ apt install sops
 
 ### Options de la commande `sops`
 
-Il est possible de filtrer les clés de valeur du fichier que vous voulez chiffrer à chiffrer en utilisant l'option `--encrypted-regex`. Vous obtiendrez ainsi un fichier où seules les éléments correspondant à l'expression régulière (comme les mots de passe et les clés d'API) seront chiffrés. 
+Il est possible de filtrer les clés de valeur à chiffrer dans le fichier en utilisant l'option `--encrypted-regex`. Vous obtiendrez ainsi un fichier où seuls les éléments correspondant à l'expression régulière (comme les mots de passe et les clés d'API) seront chiffrés. 
 
 ```bash
 sops --encrypt --encrypted-regex '^(password|apiKey)$' --in-place ./secrets.yaml
@@ -61,7 +61,7 @@ Vous pouvez aussi spécifier des options complémentaires pour contrôler le nom
 
 `age` est un outil de chiffrement qui permet de chiffrer et déchiffrer des fichiers. Il est très simple à utiliser et ne nécessite pas de configuration particulière. Il fonctionne avec une paire de clés de chiffrement, une clé publique et une clé privée.
 
-Premièrement, il vous faut installer `age` sur votre machine. Vous pouvez lire la documentation et le télécharger depuis le site officiel de [age](https://github.com/FiloSottile/age)
+Premièrement, il vous faut installer `age` sur votre machine. Vous pouvez lire la documentation et le télécharger depuis le site officiel de [age](https://github.com/FiloSottile/age).
 
 Vous pouvez ensuite créer une paire de clés de chiffrement en utilisant la commande suivante :
 
@@ -69,7 +69,7 @@ Vous pouvez ensuite créer une paire de clés de chiffrement en utilisant la com
 age-keygen -o secret.txt
 ```
 
-Il est important le fichier de la clé de chiffrement soit conservé dans un endroit sécurisé. Typiquement, en contexte sops, on retrouve la clé sous `~/.config/sops/age/secret.txt` avec des permissions de visibilité seulement pour l'utilisateur.
+Il est important que le fichier de la clé de chiffrement soit conservé dans un endroit sécurisé. Typiquement, en contexte sops, on retrouve la clé sous `~/.config/sops/age/secret.txt` avec des permissions de visibilité seulement pour l'utilisateur.
 
 Pour utiliser cette clé de chiffrement pour chiffrer un fichier sans avoir de fichier .sops.yaml il faut d'abord exporter le chemin du fichier de clé dans une variable d'environnement.
 
@@ -193,9 +193,9 @@ creation_rules:
   - kms: arn:aws:kms:us-west-2:123456789012:key/1234abcd-12ab-34cd-56ef-1234567890ab
 ```
 
-Dans cet exemple, nous avons configuré `sops` pour qu'il chiffre tous les fichiers la clé de chiffrement `arn:aws:kms:us-west-2:123456789012:key/1234abcd-12ab-34cd-56ef-1234567890ab` qui est hébergée sur AWS KMS. Bien sûr, votre utilisateur doit avoir les droits nécessaires pour accéder à cette clé de chiffrement.
+Dans cet exemple, nous avons configuré `sops` pour qu'il chiffre tous les fichiers avec la clé de chiffrement `arn:aws:kms:us-west-2:123456789012:key/1234abcd-12ab-34cd-56ef-1234567890ab` qui est hébergée sur AWS KMS. Bien sûr, votre utilisateur doit avoir les droits nécessaires pour accéder à cette clé de chiffrement.
 
-Vous pouvez aussi, utiliser un autre algorithme de chiffrement en utilisant une clé AGE ou PGP.
+Vous pouvez aussi utiliser un autre algorithme de chiffrement en utilisant une clé AGE ou PGP.
 
 Le fichier `.sops.yaml` ressemblera alors à ceci :
 
@@ -206,9 +206,9 @@ creation_rules:
       age1ydpuxyda7ztcw4rnr0en555a8c39p03pvqeecf2fhjrvnl4unuzq82lj3x
 ```
 
-Chaque ligne qui début par `age` est une clé de chiffrement. Vous pouvez en ajouter autant que vous voulez, il suffit de mettre une virgule à la fin de la ligne et de continuer sur la ligne suivante. Typiquement, une par personne qui doit accéder aux secrets.
+Chaque ligne qui débute par `age` est une clé de chiffrement. Vous pouvez en ajouter autant que vous voulez, il suffit de mettre une virgule à la fin de la ligne et de continuer sur la ligne suivante. Typiquement, une par personne qui doit accéder aux secrets.
 
-Vous pouvez aussi préciser d'autres paramètres comme le format du fichier, les fichiers qui doivent être chiffrés, le patterns des clés de valeur à chiffrer, etc.
+Vous pouvez aussi préciser d'autres paramètres comme le format du fichier, les fichiers qui doivent être chiffrés, les patterns des clés de valeur à chiffrer, etc.
 
 **.sops.yaml**
 
@@ -233,7 +233,7 @@ Dans notre contexte, nous utilisons AWS KMS pour chiffrer nos secrets. Pour cela
 
 Pour utiliser une clé de chiffrement AWS KMS, vous devez avoir un compte AWS et vous devez avoir configuré votre compte pour qu'il puisse accéder à la clé de chiffrement.
 
-La création de la clé est hors du scope de cet article, mais vous pouvez consulter la [documentation officielle d'AWS]https://aws.amazon.com/fr/kms/getting-started/?nc1=h_ls) pour plus d'informations.
+La création de la clé est hors du scope de cet article, mais vous pouvez consulter la [documentation officielle d'AWS](https://aws.amazon.com/fr/kms/getting-started/?nc1=h_ls) pour plus d'informations.
 
 Pour utiliser une clé de chiffrement AWS KMS, vous devez spécifier l'ARN de la clé dans le fichier `.sops.yaml` :
 
@@ -242,7 +242,7 @@ creation_rules:
   - kms: arn:aws:kms:us-west-2:123456789012:key/1234abcd-12ab-34cd-56ef-1234567890ab
 ```
 
-Le policy pour permettre l'utilisation de cette clé de chiffrement est la suivante :
+La politique pour permettre l'utilisation de cette clé de chiffrement est la suivante :
 
 ```json
 {
@@ -263,7 +263,7 @@ Le policy pour permettre l'utilisation de cette clé de chiffrement est la suiva
 
 ## Autres systèmes supportés
 
-Bien sûr, tout les projets ne sont pas hébergés sur AWS. SOPS supporte d'autres systèmes de chiffrement comme Azure Key Vault, GCP KMS, PGP, etc. Vous pouvez consulter la documentation officielle pour plus d'informations.
+Bien sûr, tous les projets ne sont pas hébergés sur AWS. SOPS supporte d'autres systèmes de chiffrement comme Azure Key Vault, GCP KMS, PGP, etc. Vous pouvez consulter la documentation officielle pour plus d'informations.
 
 ## Conclusion
 
@@ -278,5 +278,5 @@ Commencez dès maintenant à intégrer SOPS dans vos workflows pour renforcer la
 ---
 Cet article fait partie du _Advent of Tech 2024 @ Onepoint_, une série d'articles tech publiés par [Onepoint](https://www.groupeonepoint.com/fr/) pour patienter jusqu'à Noël.
 
-Voir tous les articules du [Advent of Tech 2024](https://dev.to/onepoint/advent-of-tech-2024-onepoint-le)
+Voir tous les articles du [Advent of Tech 2024](https://dev.to/onepoint/advent-of-tech-2024-onepoint-le)
 

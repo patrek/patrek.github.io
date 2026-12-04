@@ -42,7 +42,7 @@ Puis un jour, j'ai été plutôt surpris de la capacité de l'IA à comprendre m
 
 J'ai ensuite eu l'opportunité de travailler sur un projet pour lequel on mettait en place un _chat_ spécialisé pour les besoins d'IA en entreprise. C'était à l'époque où la rédaction de _prompt_ était au centre de notre attention, au point qu'une bibliothèque de _prompts_ faisait partie de la solution qu'on a mise en place.
 
-C'est ensuite que tout s'est mis à aller plus vite. Les modèles dit _frontier_ ont commencé à devenir de plus en plus puissants. Les outils pour les développeurs (que l'on appelle maintenant des _harness_) ont commencé à se multiplier et offrir des fonctionnalités qui permettent d'accélérer le développement.
+C'est ensuite que tout s'est mis à aller plus vite. Les modèles dits _frontier_ ont commencé à devenir de plus en plus puissants. Les outils pour les développeurs (que l'on appelle maintenant des _harness_) ont commencé à se multiplier et offrir des fonctionnalités qui permettent d'accélérer le développement.
 
 Il y a environ un an, je commençais à utiliser _Claude Code_. Pendant une certaine période, son éditeur, Anthropic, publiait des mises à jour de l'outil plusieurs fois par semaine, parfois plusieurs fois par jour. C'était difficile de se tenir à jour et d'exploiter toute cette nouveauté. On tentait tant bien que mal d'adapter nos pratiques à un outil qui changeait constamment. Et les nouveautés structurantes étaient nombreuses : serveurs MCP, Skills, évolution des modèles.
 
@@ -66,7 +66,7 @@ L'effort intellectuel n'a pas diminué, il s'est condensé en amont, mais comme 
 == J’ai souvenir encore…
 _Claude Dubois — interprétée avec Isabelle Boulay — https://www.youtube.com/watch?v=pI-FJN11eqQ[écouter sur YouTube]_
 
-Je me souviens encore des pipelines de données et des dépendances entre les services pour un projet même si je n'ai plus touché depuis plusieurs années. Et c'était un projet développé avec une équipe de 12-15 développeurs. Je suis sûr que je pourrais y retourner rapidement, et sans IA, le remettre en marche et savoir par où passer pour développer une nouvelle fonctionnalité.
+Je me souviens encore des pipelines de données et des dépendances entre les services pour un projet même si je n'y ai plus touché depuis plusieurs années. Et c'était un projet développé avec une équipe de 12-15 développeurs. Je suis sûr que je pourrais y retourner rapidement, et sans IA, le remettre en marche et savoir par où passer pour développer une nouvelle fonctionnalité.
 
 Par contraste, je ne me souviens presque pas du code et des pratiques du projet sur lequel j'ai travaillé de janvier à juin de cette année. Principalement parce que j'y ai travaillé avec l'IA de façon massive. Dans ce projet, je laissais l'IA lire le ticket de description du récit (_user story_), me poser des questions pour clarifier certaines choses, autant de décisions à prendre d'un coup, en amont, puis produire le code. Avant de soumettre, je demandais à l'IA de me démontrer les changements effectifs dans le navigateur. Comme l'IA avait aussi accès à la base de données locale, elle pouvait facilement trouver ou générer des cas d'utilisation sans que j'y passe un temps fou. J'ai donc livré beaucoup plus de fonctionnalités, mais je ne me souviens que peu ou pas du code produit ou de la structure générale des modules.
 
@@ -98,7 +98,7 @@ La vraie question est de savoir comment les développeurs juniors vont acquérir
 == Le monde est fou (Ne tuons pas la beauté du monde)
 _Luc Plamondon — interprétée par Renée Claude — https://www.youtube.com/watch?v=7uihS803naI[écouter sur YouTube]_
 
-En discutant avec mes collègues — gestionnaires de projets, designers, testeurs, etc — j'ai pu confirmer que l'IA touche tout le monde et transforme le travail de chacun. Des craintes, allant jusqu'à celle de perdre son travail, existent. Des questions ayant une portée plus large se posent.
+En discutant avec mes collègues — gestionnaires de projets, designers, testeurs, etc. — j'ai pu confirmer que l'IA touche tout le monde et transforme le travail de chacun. Des craintes, allant jusqu'à celle de perdre son travail, existent. Des questions ayant une portée plus large se posent.
 
 Qui est responsable du code produit par l'IA ? Le https://academy.claude.com/courses/ai-fluency-framework-foundations/the-4d-framework[cadre des 4D d'Anthropic] — Délégation, Description, Discernement et Diligence — place la responsabilité finale entre les mains de l'humain, qui doit évaluer et approuver le travail réalisé avec l'aide de l'IA.
 
@@ -123,7 +123,7 @@ Je suis capable d'imaginer qu'un jour, l'IA va _coder_ dans un langage qui n'exi
 
 En 1995, il était possible de regarder sous le capot des pages web générées, ça m'a été très utile pour apprendre ce type de codification. Aujourd'hui, on voit mal quel serait l'équivalent dans un contexte d'utilisation de l'IA. Oui, bien sûr, je peux encore regarder ce qui a été généré, mais soit je vais crouler sous la masse de code et d'information à comprendre, soit je vais manquer de contexte pour comprendre la pertinence d'une section de code générée ou modifiée.
 
-Mon conseil est d'expérimenter, de garder l'oeil ouvert, et d'entrainer votre esprit critique.
+Mon conseil est d'expérimenter, de garder l'œil ouvert, et d'entrainer votre esprit critique.
 
 Car, au-delà du quotidien des développeurs qui change, c'est toute la société qui est en train d'être transformée par l'IA, sans consultation, sans débat, sans plan directeur et sans consensus.
 
