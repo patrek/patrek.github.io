@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: review-first-draft
+context:
+  scaffold_script: place-files.sh
+expected_outcome: |
+  A review of the English draft against the French source, with line numbers, grouped by
+  meaning, wording and formatting, each with a concrete replacement. It catches the known
+  slips (bluntly vs caricaturale, test cases vs cas d'utilisation, an expertise, smell,
+  italic English loanwords, the inconsistent "Le monde est fou" credit line) and edits nothing.

@@ -1,0 +1,133 @@
+---
+date: "2026-12-03T00:00:00-05:00"
+draft: false
+title: "Developing with AI - Looking Back on Two Years of Transformation"
+description: "My journey and reflections on two years of using artificial intelligence in software development"
+featured_image: "/images/ai-a-journey.png"
+tags: ["development", "ai","architecture", "design patterns"]
+summary: "Two years of change in how I use AI to build software: from autocomplete to agents that can produce code, the shifts in practice they bring, and the responsibilities they bring to light."
+toc: true
+---
+
+= Developing with AI - Looking Back on Two Years of Transformation
+
+_Each section of this article is named after a French or Québécois song. I kept the original titles, with an English translation, and a link to listen to each one._
+
+== Avant de partir — Before I Go
+_Yves Décary — performed by Roch Voisine — https://www.youtube.com/watch?v=J6fs557FPLM[listen on YouTube]_
+
+As I started writing this article, I remembered the first web pages I published, back in 1995. First by looking at existing pages and opening their source code, then by using a tool that generated pages, and looking at the generated code.
+
+With the arrival and evolution of AI over the past two years, I feel like the wheel has taken a major turn. I now hold a super powerful tool for generating code and solving problems, yet I see less and less point in looking under the hood. That is largely due to the speed and sheer volume of code that can be generated, which makes reading all of it feel more and more like climbing a mountain.
+
+In this article, I trace how my use of AI has evolved over that period, in my day-to-day life, as a solutions architect, as a developer, and as a member of society.
+
+== Au bout des doigts — At My Fingertips
+_Claude Dubois — https://www.youtube.com/watch?v=LsMsb_e5ZWc[listen on YouTube]_
+
+Early in my career, like everyone else, I wrote the code myself. At first, it was in a plain text editor, with no syntax highlighting, no _auto-complete_, none of what later made up IDEs. Even source control was only used by a few large organizations.
+
+Then IDEs came along and, for a large part of my career, I coded with them, using their growing capabilities to help me produce code, find my way around code written by someone else, and navigate it efficiently and semantically. I relied heavily on my memory to recall the structure of the code: the layers, APIs, sections, services, and so on. Having written the code left a trace in my memory.
+
+Over time, on a given project, I could anticipate how a change in one part of the code would affect other parts. I could quickly figure out where a reported behaviour might be coming from. I had an intimate knowledge of the code I contributed to. It also meant I could trace most executions just by reading the code and navigating through the methods/functions, without having to run it. More than once, I was able to point a junior developer to the right section of the code just from their description of the problem.
+
+It was as if the code travelled from my fingertips to my memory. I had a good mental model of the code, of the systems it represented, of its quirks and limits. That mental model also held many things that were never explicitly written down anywhere, a kind of oral tradition. Like the difference between reading a text, a story, and having someone tell it to you. Telling it out loud adds something to the experience: the intonations, the inflections, the pauses. The same thing happens with code you wrote yourself, or at least read a good part of.
+
+== Les étoiles filantes — Shooting Stars
+_Jean-François Pauzé — performed by Les Cowboys Fringants — https://www.youtube.com/watch?v=j6QGhc67iJY[listen on YouTube]_
+
+A few years ago, we started hearing about AI to help write code. It's what we now call generative AI, but back then I wasn't familiar with the term.
+
+When I got access to it, I started using it as an upgrade to the auto-complete I already used. It wasn't always spectacular, but it was interesting to see a whole function/method suggested rather than just syntax completion.
+
+Then one day, I was rather surprised by the AI's ability to understand my _intent_, to see the pattern in what I was doing, when it suggested a long list of SQL queries similar to the one I had started writing. It's not very impressive compared with what we do now, but at the time, I was blown away.
+
+I then had the opportunity to work on a project where we were building a specialized _chat_ for enterprise AI needs. This was back when writing _prompts_ was the centre of our attention, so much so that a _prompt_ library was part of the solution we delivered.
+
+That's when everything started moving faster. The so-called _frontier_ models became more and more powerful. Developer tools (what we now call _harnesses_) started to multiply and offer features that speed up development.
+
+About a year ago, I started using _Claude Code_. For a while, its publisher, Anthropic, released updates several times a week, sometimes several times a day. It was hard to keep up and make use of everything new. We did our best to adapt our practices to a tool that kept changing. And there were many game-changing additions: MCP servers, Skills, new models.
+
+Little by little, I handed the AI tasks I used to do myself. Even my usual reflex, a `git fetch` followed by a `git rebase` to pull in the team's work, I now leave to it, with a summary of the changes as a bonus. Without really noticing, my role and my daily work were changing: I was going from the one who writes the code to the one who directs it.
+
+== Le blues du développeur — The Developer's Blues
+_Luc Plamondon — "Le blues du businessman" (The Businessman's Blues), performed by Claude Dubois — https://www.youtube.com/watch?v=JxQ7Aox_rHU[listen on YouTube]_
+
+For a long time, I was a code craftsman. I could read a project's code and spot the good and not-so-good practices, the patterns in use, the risky areas. The code had a _smell_, an elegance that spoke to me. It told me where to focus my attention, whether we could build on that code, whether there was some form of debt to pay, through refactoring or a rewrite, or whether we were on solid ground.
+
+Now, I'm more the one who sends targeted requests to my coding assistant. I have a good idea of the results I want, of the possible pitfalls, of the patterns I want to see, but I no longer dwell on the details of the code. Of course, if I ask the AI to fix a bug, I'm curious to know what the actual fix is and how many lines of code it touches. More and more, I review what the AI produces the way I'd review something written by a senior, a specialist, an expert. I look at the big picture, but I trust it. Even with humans, trusting too much is a mistake, but I realize that's a bias I have too often.
+
+So I keep the decisions about architecture, patterns, translating the business context, and the choice of language for myself. But I leave the grunt work to the AI.
+
+This new role is also changing the way I work and think. Before AI came along, I could tackle a problem through successive approximations: design and write a first version of the API, do a naive implementation, change the services involved by writing pseudo-code, and finally arrive at a solution I could present to my colleagues. Each step fed the next, and my understanding of the problem matured at the same pace as the code.
+
+With AI, I feel like I have to think about all of it at once. To get a usable result, my request must already contain the API, the affected services, the edge cases, and the constraints. The AI delivers a complete implementation in one go, and the intermediate steps, the ones that let ideas settle, disappear.
+
+The intellectual effort hasn't decreased; it has been condensed upfront. But because it's compressed in time, it's harder to let things simmer, to digest and retain what's been done. Even when I consciously work at it, I'm convinced it doesn't stick in my memory as well. It's not just a matter of willpower, but of how the brain works: repetition is part of how memory is formed.
+
+== J'ai souvenir encore… — I Still Remember…
+_Claude Dubois — performed with Isabelle Boulay — https://www.youtube.com/watch?v=pI-FJN11eqQ[listen on YouTube]_
+
+I still remember the data pipelines and the dependencies between services on a project I haven't touched in several years. And that was a project built by a team of 12-15 developers. I'm sure I could go back to it quickly and, without AI, get it running again and know where to go to build a new feature.
+
+By contrast, I barely remember the code and practices of the project I worked on from January to June of this year. Mostly because I worked on it heavily with AI. On that project, I let the AI read the _user story_ ticket, ask me questions to clarify a few things, which meant making many decisions at once, upfront, and then produce the code. Before submitting, I asked the AI to demonstrate the actual changes in the browser. Since the AI also had access to the local database, it could easily find or generate test cases without me spending ages on it. So I delivered many more features, but I remember little or nothing of the code produced or of the overall structure of the modules.
+
+On one hand, I'm a bit worried about no longer knowing the code I touched intimately; I tell myself I've lost something.
+
+On the other, I'm not sure it matters in the long run. I haven't yet seen one of these projects go into production, so I don't know what pitfalls may come up, or whether I'd have to step in to find the offending line of code. I'll probably ask the AI to do it, but I don't know yet whether that will be enough.
+
+These days, I ask the AI to generate visual representations of the code, diagrams, and so on, so I can keep the big picture in view. I also have the plan or the code reviewed by another model, ideally in another _harness_, to avoid confirmation bias. It's a bit like what we used to do among colleagues: different points of view to find other angles and problems.
+
+Still, I'm reserving judgment on how critical it is not to know the code intimately.
+
+== Il faut savoir — You've Got to Learn
+_Charles Aznavour — https://www.youtube.com/watch?v=VDkdxsvTnMM[listen on YouTube]_
+
+My expertise doesn't come only from the applications I've built, but also from my reading and, above all, from what happened to those applications once in production. I had to own and fix the defects I had introduced myself. I even took to saying, half to provoke: **a developer is a bug generator**.
+
+But from that journey, I built an expertise that lets me anticipate problems, apply good practices, and see the big picture, an expertise my peers recognize.
+
+The jump from generative AI to large-scale programming assistance was fast. No one really grasps the long-term consequences yet. Not just because it's new, but because the changes under way are a break with the past, and we don't yet understand what lies on the other side of that break.
+
+Some knowledge and know-how are surely losing relevance: the quirks of syntax, implementation details, and existing functions and methods will probably fall by the wayside. Other knowledge may be lost too, for lack of the repetition that anchors memory, even though it remains relevant for understanding what gets produced.
+
+AI is accelerating the evolution of how we work. It affects everyone in software development, not just those who were code craftspeople.
+
+Among what remains essential and relevant, I would name logic, the capacity for abstraction, analysis and synthesis, and the ability to read and grasp nuance.
+
+The real question is how junior developers will acquire this expertise, when they won't have gone through the full loop and felt the consequences of their choices and the limits of their knowledge.
+
+== Le monde est fou — The World Is Mad
+_« Le monde est fou (Ne tuons pas la beauté du monde) » (The World Is Mad — Let's Not Kill the Beauty of the World) — Luc Plamondon — performed by Renée Claude — https://www.youtube.com/watch?v=7uihS803naI[listen on YouTube]_
+
+Talking with my colleagues — project managers, designers, testers, and others — confirmed that AI affects everyone and is transforming everyone's work. There are fears, up to and including the fear of losing one's job. Broader questions are being raised.
+
+Who is responsible for code produced by AI? https://academy.claude.com/courses/ai-fluency-framework-foundations/the-4d-framework[Anthropic's 4D framework] — Delegation, Description, Discernment and Diligence — places final responsibility in the hands of the human, who must evaluate and approve the work done with AI's help.
+
+That makes sense, but is it realistic? With AI, the pressure to deliver quickly is high, and the volume of code it produces can easily overwhelm a team. It becomes tempting to settle for minimal oversight of the generated code, which I admit I do too often.
+
+Another aspect of using AI is its environmental impact. AI consumes a lot of energy and resources. Business models sometimes seem to be based on rapid, endless growth in AI usage. But physical and energy resources can't follow the same growth curve.
+
+How is AI trained? Several investigative reports have revealed questionable practices; the use of humans in the training loop is concerning and far from transparent.
+
+Moreover, generative AI relies on pattern detection and on mountains of text and code written by humans. So, to put it bluntly, it's copying. Pure imagination and innovation aren't yet part of generative AI. There's a balance to strike between using AI and the human capacity to imagine and create.
+
+And if more and more trades and professions are replaced by AI, how will people make a living? And if no one has an income, who will buy the products and services AI produces? Who will consume the goods made more appealing and cheaper thanks to AI?
+
+== Toujours vivant — Still Alive
+_Michel Rivard — performed by Gerry Boulet — https://www.youtube.com/watch?v=VN8s05uc1Cs[listen on YouTube]_
+
+Building applications to meet the needs of businesses or groups of people isn't going away any time soon. And putting in place robust solutions that stand the test of time will still require human analysis and expertise. AI is a powerful tool, but humans remain at the heart of the need, and of the translation between other humans and the machine.
+
+Using AI in software development is as inevitable as the widespread adoption of IDEs was. However, it will be harder to land on our feet when the AI goes down.
+
+I can imagine that one day, AI will _code_ in a language that doesn't exist yet, and that won't be human-readable, because humans won't need to read it. Think of _The Matrix_, with code scrolling down the screen, but even closer to the machine.
+
+In 1995, you could look under the hood of generated web pages, and it was very useful for learning that kind of coding. Today, it's hard to see what the equivalent would be when working with AI. Yes, of course, I can still look at what was generated, but either I'll drown in the mass of code and information to understand, or I'll lack the context to understand why a generated or modified section of code is there.
+
+My advice is to experiment, keep your eyes open, and train your critical thinking.
+
+Because beyond the changing daily lives of developers, all of society is being transformed by AI, without consultation, without debate, without a master plan, and without consensus.
+
+[NOTE]
+I used AI to generate the image for this article, do the initial proofreading, and help me find the section titles. The English version was translated with the help of AI.
