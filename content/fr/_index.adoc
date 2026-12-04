@@ -4,4 +4,6 @@ cascade:
     featured_image: "/images/sherby.jpg"
     toc: true
 ---
-Bienvenue dans mes articles en français. J'espère qu'ils vous plairont. Visitez aussi mes articles en anglais link:/en/[ici] ils ne sont pas tous sur le même sujet.
+Bienvenue dans mes articles en français. J'espère qu'ils vous plairont.
+
+Do you read English? My articles in English are link:/en/[here]; they're not all on the same topics.

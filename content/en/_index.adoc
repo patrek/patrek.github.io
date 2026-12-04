@@ -5,5 +5,7 @@ cascade:
     toc: true
 ---
 
-Welcome to my articles in English. I hope you enjoy them. You can also take a look at my articles in French link:/fr/[here] there are not all on the same subject.
+Welcome to my articles in English. I hope you enjoy them.
+
+Vous lisez le français ? Mes articles en français sont link:/fr/[ici] ; ils ne portent pas tous sur les mêmes sujets.
 
