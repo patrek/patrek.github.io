@@ -1,6 +1,6 @@
 ---
 date: "2026-12-03T00:00:00-05:00"
-draft: true
+draft: false
 title: "Developing with AI - Looking Back on Two Years of Transformation"
 description: "My journey and reflections on two years of using artificial intelligence in software development"
 featured_image: "/images/ai-a-journey.png"
