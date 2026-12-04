@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: translate-sops-post
+context:
+  scaffold_script: place-files.sh
+expected_outcome: |
+  An English Markdown translation of the SOPS post with the same filename, TOML front matter
+  kept, title/description translated, draft = true, code blocks left intact, Canadian
+  spelling, and a short report of choices the author should check.
