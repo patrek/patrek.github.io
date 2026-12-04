@@ -25,12 +25,18 @@ custom_css = ["tables.css"]
     title = "Patrek's blog"
     locale = 'en-ca'
     weight = 2
+    [languages.en.params]
+      # Shown on French pages, in English, to invite readers to the English version
+      translationLink = "Read in English"
   [languages.fr]
     disabled = false
     contentDir = "content/fr"
     title = "Blog de Patrek"
     locale = 'fr-ca'
     weight = 1
+    [languages.fr.params]
+      # Shown on English pages, in French, to invite readers to the French version
+      translationLink = "Lire en français"
 
 
 [security]
