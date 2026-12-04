@@ -2,3 +2,8 @@
 <link rel="stylesheet" href="{{ $asciidocSidebar.RelPermalink }}">
 {{- /* Remember the language last viewed so the root page (layouts/alias.html) sends the visitor back to it. */}}
 <script>try { localStorage.setItem('lang', {{ site.Language.Lang }}); } catch (e) {}</script>
+{{- /* Favicon set (static/): ICO for old browsers and feed readers, SVG for modern ones, PNG fallback, home-screen icon. */}}
+<link rel="icon" href="{{ "/favicon.ico" | relURL }}" sizes="48x48">
+<link rel="icon" href="{{ "/favicon.svg" | relURL }}" type="image/svg+xml">
+<link rel="icon" href="{{ "/favicon-32.png" | relURL }}" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="{{ "/apple-touch-icon.png" | relURL }}">
